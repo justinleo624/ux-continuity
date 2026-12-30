@@ -1,0 +1,4 @@
+interface:
+  display_name: "延续现有产品设计"
+  short_description: "从现有内容、组件与交互流程中提取约定，沿用到新功能并验证一致性"
+  default_prompt: "使用 $ux-continuity 延续现有设计开发这个功能，并验证新旧路径的交互一致性。"
